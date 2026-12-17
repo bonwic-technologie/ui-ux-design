@@ -1,0 +1,906 @@
+{
+  "company": "Bonwic Technologies",
+  "github": "https://github.com/bonwic-technologie",
+  "repo": "https://github.com/bonwic-technologie/ui-ux-design",
+  "sister_repo": "https://github.com/bonwic-technologie/website-design-and-development",
+  "projects": [
+    {
+      "slug": "foreastro",
+      "name": "ForeAstro: Astro & Divy Darbar",
+      "url": "https://play.google.com/store/apps/details?id=com.foreastro.app&hl=en_IN",
+      "type": "mobile",
+      "platform": "Android app",
+      "industry": "Astrology & Spirituality",
+      "country": "India",
+      "summary": "Bilingual (English and Hindi) Vedic astrology app combining AI predictions, daily panchang and live astrologer consultations.",
+      "design_focus": "Warm, devotional imagery paired with a clean card-based UI, so a feature-rich app still feels calm and easy to use.",
+      "ui_highlights": [
+        "Personalised 'Today' dashboard with energy score, moon and rising sign, lucky colour and number",
+        "Gradient quick-action tiles for Ask AI, Love, Face Read and My Story",
+        "'Talk to an Astrologer' screen with online-now avatars, per-minute pricing and specialty filters",
+        "Explore hub with premium AI cards and colour-coded free tools (Cosmic Bond, Marriage Timing, Panchang, Daily Quiz)",
+        "Five-tab bottom navigation with a highlighted central Consult button",
+        "Wallet balance and credits shown in the header",
+        "Store listing visuals with lifestyle photography and short benefit-led headlines"
+      ],
+      "palette": [
+        "#E53935",
+        "#7C4DFF",
+        "#F5EDE6",
+        "#FF8A3D",
+        "#1F2937"
+      ],
+      "screens": [
+        "mobile/foreastro/screens/1.jpg",
+        "mobile/foreastro/screens/2.jpg",
+        "mobile/foreastro/screens/3.jpg",
+        "mobile/foreastro/screens/4.jpg",
+        "mobile/foreastro/screens/5.jpg",
+        "mobile/foreastro/screens/6.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/foreastro.jpg",
+      "live": true
+    },
+    {
+      "slug": "shareperks",
+      "name": "SharePerks",
+      "url": "https://play.google.com/store/apps/details?id=com.shareperks&hl=en_IN",
+      "type": "mobile",
+      "platform": "Android app",
+      "industry": "Fintech / Shareholder Rewards",
+      "country": "India",
+      "summary": "Shareholder rewards app that unlocks gift cards, cashbacks and discounts from listed companies you invest in.",
+      "design_focus": "Bold violet-and-pink brand system with brand-logo cards, so complex shareholder eligibility rules feel as simple as shopping for a gift card.",
+      "ui_highlights": [
+        "Branded splash screen ('Investing Made Rewarding')",
+        "Home with active-perk summary, Top Perks and Top Brands carousels",
+        "Top Perks catalogue with search, A–Z sort and Gift Cards / Cashbacks / Discount Coupons tabs",
+        "Perk detail showing ticker, perk ID and eligibility (holding period, shares required)",
+        "'Verify Eligibility' flow with a fallback non-shareholder perk",
+        "Amount chips and a single 'Proceed To Payment' action on the claim screen",
+        "Bottom navigation for Home, Claimed, Holdings, Wallet and Profile"
+      ],
+      "palette": [
+        "#6A0DFF",
+        "#FF3DA6",
+        "#FFFFFF",
+        "#F4F0FF",
+        "#111827"
+      ],
+      "screens": [
+        "mobile/shareperks/screens/1.jpg",
+        "mobile/shareperks/screens/2.jpg",
+        "mobile/shareperks/screens/3.jpg",
+        "mobile/shareperks/screens/4.jpg",
+        "mobile/shareperks/screens/5.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/shareperks.jpg",
+      "live": true
+    },
+    {
+      "slug": "chubbycheekscreamery",
+      "name": "Chubby Cheeks Creamery",
+      "url": "https://www.chubbycheekscreamery.com/",
+      "type": "web",
+      "platform": "Shopify Stores",
+      "industry": "Food & Beverage",
+      "country": "India",
+      "summary": "Handcrafted ice cream brand in Delhi.",
+      "design_focus": "Appetite-led visuals, quick flavour discovery and a short path to same-day ordering.",
+      "ui_highlights": [
+        "Online store with same-day delivery slots",
+        "Flavour collections (classic, French custard, vegan sorbets)",
+        "Seasonal specials",
+        "Catering page",
+        "WhatsApp ordering"
+      ],
+      "palette": [
+        "#261D17",
+        "#FFFFFF",
+        "#89401E",
+        "#C47643",
+        "#EACAA8"
+      ],
+      "screens": [
+        "web/chubbycheekscreamery/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/chubbycheekscreamery.jpg",
+      "live": true
+    },
+    {
+      "slug": "adanicreations",
+      "name": "Adani Creation",
+      "url": "https://adanicreations.com/",
+      "type": "web",
+      "platform": "Shopify Stores",
+      "industry": "Fashion (Menswear)",
+      "country": "India",
+      "summary": "Men's ethnic wear label from Ahmedabad (sherwani, kurta, Jodhpuri, Indo-western, tuxedo).",
+      "design_focus": "Editorial product imagery, collection-first navigation and an easy path to tailoring and appointments.",
+      "ui_highlights": [
+        "Global shipping in USD",
+        "Bespoke tailoring",
+        "Video-call appointment booking",
+        "Collections and store locator"
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#30332C",
+        "#0E1014",
+        "#D6D1CD",
+        "#58534A"
+      ],
+      "screens": [
+        "web/adanicreations/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/adanicreations.jpg",
+      "live": true
+    },
+    {
+      "slug": "iskiuski",
+      "name": "IskiUski",
+      "url": "https://iskiuski.com/",
+      "type": "web",
+      "platform": "Shopify Stores",
+      "industry": "Jewellery",
+      "country": "India",
+      "summary": "Gold, diamond and hallmarked silver jewellery store (rings, earrings, mangalsutras, pendants, nose pins).",
+      "design_focus": "Premium feel with trust signals (hallmarks, certificates) placed close to product discovery.",
+      "ui_highlights": [
+        "Hero sliders",
+        "New arrivals",
+        "Featured products",
+        "Wishlist",
+        "Ring/bangle sizers",
+        "Design-your-own and EMI pages"
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#C1AC96",
+        "#DCCFC0",
+        "#8F734C"
+      ],
+      "screens": [
+        "web/iskiuski/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/iskiuski.jpg",
+      "live": true
+    },
+    {
+      "slug": "space18",
+      "name": "Space 18 Australia",
+      "url": "https://space18.com.au/",
+      "type": "web",
+      "platform": "Shopify Stores",
+      "industry": "Lifestyle & Stationery",
+      "country": "Australia",
+      "summary": "Sydney-based eco-friendly stationery and lifestyle brand (eternal pencils, pens, eco-felt, drinkware, bags).",
+      "design_focus": "Clean, product-forward layout with simple top-level categories and gifting paths.",
+      "ui_highlights": [
+        "AU/CN storefronts",
+        "Corporate gifting hub",
+        "Club 18 loyalty",
+        "News blog"
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#565D4A",
+        "#88AC77"
+      ],
+      "screens": [
+        "web/space18/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/space18.jpg",
+      "live": true
+    },
+    {
+      "slug": "labelkanupriya",
+      "name": "Label Kanupriya",
+      "url": "https://www.labelkanupriya.com/",
+      "type": "web",
+      "platform": "Shopify Stores",
+      "industry": "Fashion (Womenswear)",
+      "country": "India",
+      "summary": "Contemporary Indian womenswear label (draped skirt sets, co-ords, kaftans, crop-top sharara sets, resort dresses).",
+      "design_focus": "Lookbook-style browsing with carousels and shoppable video to keep visitors exploring.",
+      "ui_highlights": [
+        "Bestsellers and new-arrival carousels",
+        "Shoppable 'Watch & Buy' videos",
+        "Wishlist",
+        "Returns app",
+        "Multi-currency"
+      ],
+      "palette": [
+        "#F6F5F0",
+        "#6B4838",
+        "#382E24",
+        "#767165",
+        "#B7B6A2"
+      ],
+      "screens": [
+        "web/labelkanupriya/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/labelkanupriya.jpg",
+      "live": true
+    },
+    {
+      "slug": "worldofwatchesindia",
+      "name": "World of Watches",
+      "url": "https://www.worldofwatchesindia.com/",
+      "type": "web",
+      "platform": "Shopify Stores",
+      "industry": "Luxury Retail (Watches)",
+      "country": "India",
+      "summary": "Multi-brand watch retailer with six stores in Gurgaon (Seiko, Tissot, Movado, Citizen, Titan and 15+ fashion brands).",
+      "design_focus": "Dark, premium aesthetic with brand-first navigation and strong local store discovery.",
+      "ui_highlights": [
+        "Brand pages",
+        "Store locator",
+        "Budget/occasion/area landing pages",
+        "Watch services and a journal",
+        "Built for local SEO"
+      ],
+      "palette": [
+        "#010101",
+        "#EFEEEA",
+        "#595F58"
+      ],
+      "screens": [
+        "web/worldofwatchesindia/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/worldofwatchesindia.jpg",
+      "live": true
+    },
+    {
+      "slug": "blisseallure",
+      "name": "Blisse Allure",
+      "url": "https://www.blisseallure.in/",
+      "type": "web",
+      "platform": "Shopify Stores",
+      "industry": "Jewellery",
+      "country": "India",
+      "summary": "925 sterling silver demi-fine jewellery brand (necklaces, earrings, rings, bracelets, anklets).",
+      "design_focus": "Premium feel with trust signals (hallmarks, certificates) placed close to product discovery.",
+      "ui_highlights": [
+        "BIS-certified trust badges",
+        "Category sliders",
+        "Featured collection",
+        "Gifting banners",
+        "Shoppable floating video",
+        "Testimonials and Shiprocket order tracking"
+      ],
+      "palette": [
+        "#EFEEE9",
+        "#CCADA5",
+        "#3F3734",
+        "#B08981"
+      ],
+      "screens": [
+        "web/blisseallure/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/blisseallure.jpg",
+      "live": true
+    },
+    {
+      "slug": "rustictown",
+      "name": "Rustic Town",
+      "url": "https://rustictown.in/",
+      "type": "web",
+      "platform": "Shopify Stores",
+      "industry": "Leather Goods",
+      "country": "India",
+      "summary": "Handcrafted leather bags and accessories brand (satchels, messengers, duffels, journals, wallets, backpacks) supporting 300+ artisans.",
+      "design_focus": "Craft storytelling, warm tones and collection grids that make a wide catalogue easy to scan.",
+      "ui_highlights": [
+        "Collection grid",
+        "Bestseller carousels with image sliders",
+        "Before/after comparison slider",
+        "Blog ('The Rustic Edit')",
+        "Live chat; offices in India",
+        "US and UK"
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#271F17",
+        "#544130",
+        "#BD9E80",
+        "#795F48"
+      ],
+      "screens": [
+        "web/rustictown/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/rustictown.jpg",
+      "live": true
+    },
+    {
+      "slug": "gregoryjewellers",
+      "name": "Gregory Jewellers",
+      "url": "https://www.gregoryjewellers.com.au/",
+      "type": "web",
+      "platform": "WordPress Websites",
+      "industry": "Jewellery & Watches",
+      "country": "Australia",
+      "summary": "Australian fine jewellery and luxury watch retailer (since 1967) - engagement rings, lab-diamond line, pearls, and authorised dealer for TAG Heuer, Tudor, IWC, Breitling and more.",
+      "design_focus": "Luxury, campaign-driven storytelling balanced with clear routes to rings, watches and boutiques.",
+      "ui_highlights": [
+        "WooCommerce store",
+        "Seasonal campaign hero sliders",
+        "Boutique booking",
+        "Journal and Instagram feed"
+      ],
+      "palette": [
+        "#292211",
+        "#CE0B2E",
+        "#57472F",
+        "#D1C0B5",
+        "#A07866"
+      ],
+      "screens": [
+        "web/gregoryjewellers/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/gregoryjewellers.jpg",
+      "live": true
+    },
+    {
+      "slug": "flipkartacademy",
+      "name": "Flipkart Supply Chain Operations Academy (SCOA)",
+      "url": "https://flipkartacademy.com/",
+      "type": "web",
+      "platform": "WordPress Websites",
+      "industry": "Education & Skilling",
+      "country": "India",
+      "summary": "Free e-commerce/logistics skilling academy by Flipkart, recognised by NCVET.",
+      "design_focus": "Clear calls to apply, plain-language FAQs and accessibility for a wide audience.",
+      "ui_highlights": [
+        "Course catalogue (regular and NCVET programs)",
+        "Separate application flows",
+        "Region map",
+        "Impact counters",
+        "FAQ accordion",
+        "Gallery",
+        "Accessibility toolbar and trainee support"
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#101A29",
+        "#BDBFBC",
+        "#B7A48F",
+        "#AD7F5E"
+      ],
+      "screens": [
+        "web/flipkartacademy/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/flipkartacademy.jpg",
+      "live": true
+    },
+    {
+      "slug": "shribalajidevelopers",
+      "name": "Shri Balaji Developers",
+      "url": "https://shribalajidevelopers.com/",
+      "type": "web",
+      "platform": "WordPress Websites",
+      "industry": "Real Estate",
+      "country": "India",
+      "summary": "Real-estate developer site for affordable 2 & 3 BHK homes in Greater Noida West.",
+      "design_focus": "Project cards with key specs up front, trust counters and always-visible enquiry actions.",
+      "ui_highlights": [
+        "Hero slider",
+        "Animated stat counters",
+        "Project cards (Rose Tower, Lotus Tower, Arsh Villa)",
+        "Testimonials",
+        "Site-visit booking",
+        "Floating AI chat assistant",
+        "EMI calculator and WhatsApp lead capture"
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#3D3728",
+        "#847766",
+        "#A89684",
+        "#CCC1B4"
+      ],
+      "screens": [
+        "web/shribalajidevelopers/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/shribalajidevelopers.jpg",
+      "live": true
+    },
+    {
+      "slug": "conceptspace",
+      "name": "Concept Space Architects",
+      "url": "https://conceptspace.in/",
+      "type": "web",
+      "platform": "WordPress Websites",
+      "industry": "Architecture & Interiors",
+      "country": "India",
+      "summary": "Architecture and interior design firm in Noida/Greater Noida (est. 2016).",
+      "design_focus": "Portfolio-led layout with service clarity and lead capture through a cost calculator.",
+      "ui_highlights": [
+        "Service pages (turnkey, structural engineering, interior design)",
+        "Construction cost calculator",
+        "Project sliders",
+        "Animated counters",
+        "Testimonials",
+        "Blog and WhatsApp contact - SEO-focused for 'best architect in Noida'"
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#291F11",
+        "#6F6855",
+        "#564831",
+        "#9B8C5F"
+      ],
+      "screens": [
+        "web/conceptspace/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/conceptspace.jpg",
+      "live": true
+    },
+    {
+      "slug": "medxpharmacy",
+      "name": "MedX Pharmacy",
+      "url": "https://www.medxpharmacy.com/",
+      "type": "web",
+      "platform": "Custom Web Platforms",
+      "industry": "Healthcare & Pharmacy",
+      "country": "UAE",
+      "summary": "Dubai-based online pharmacy and wellness store (medicines, beauty, vitamins, sports nutrition, mother & baby, opticals) priced in AED.",
+      "design_focus": "Dense catalogue made scannable with mega-menus, ranked rails and fast search.",
+      "ui_highlights": [
+        "Mega-menu categories",
+        "Hero banner carousel",
+        "'UAE Trend Watch' ranked product rail",
+        "Tabbed top picks",
+        "Brands",
+        "Bundles & routines",
+        "Store locator and WhatsApp support"
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#6C5440",
+        "#B4A798",
+        "#372E22"
+      ],
+      "screens": [
+        "web/medxpharmacy/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/medxpharmacy.jpg",
+      "live": true
+    },
+    {
+      "slug": "pharmadots",
+      "name": "PharmaDots",
+      "url": "https://pharmadots.in/",
+      "type": "web",
+      "platform": "Custom Web Platforms",
+      "industry": "Pharma SaaS / Data",
+      "country": "India",
+      "summary": "AI-powered oncology competitive-intelligence platform (ADC Connect, IO Connect, Tumor Connect, Target Connect).",
+      "design_focus": "Clear product-module explanation for specialist buyers with demo and sign-in paths.",
+      "ui_highlights": [
+        "Marketing site with module showcase",
+        "Demo booking",
+        "Subscription page",
+        "Resources tabs pulling latest posts from a WordPress REST API",
+        "Glossary",
+        "Careers form with resume upload and reCAPTCHA",
+        "Sign-in link to the ADC Connect app"
+      ],
+      "palette": [
+        "#1E5D80",
+        "#F7FBFC",
+        "#5985A0",
+        "#1B2B43",
+        "#94BBC5"
+      ],
+      "screens": [
+        "web/pharmadots/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/pharmadots.jpg",
+      "live": true
+    },
+    {
+      "slug": "lalitdalmia",
+      "name": "Lalit Dalmia",
+      "url": "https://www.lalitdalmia.com/",
+      "type": "web",
+      "platform": "Custom Web Platforms",
+      "industry": "Luxury Fashion",
+      "country": "India",
+      "summary": "Luxury Indian couture and artisanal menswear label with a custom e-commerce build.",
+      "design_focus": "Cinematic full-screen video and restrained typography for a couture brand feel.",
+      "ui_highlights": [
+        "Full-screen video hero",
+        "Category grid (lehengas, gowns, sarees, sherwanis, bandhgalas)",
+        "Filterable product listing via query params",
+        "Wishlist",
+        "Cart",
+        "Store locator",
+        "Franchise enquiry and 'World of Lalit Dalmia' brand story pages"
+      ],
+      "palette": [
+        "#180F0A",
+        "#663427",
+        "#9C6C5B"
+      ],
+      "screens": [
+        "web/lalitdalmia/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/lalitdalmia.jpg",
+      "live": true
+    },
+    {
+      "slug": "sunbeam-ind",
+      "name": "Sunbeam",
+      "url": "https://www.sunbeam-ind.com/",
+      "type": "web",
+      "platform": "Custom Web Platforms",
+      "industry": "Corporate",
+      "country": "India",
+      "summary": "Corporate website for Sunbeam, delivered as a custom web build.",
+      "design_focus": "Straightforward corporate structure and information hierarchy.",
+      "ui_highlights": [
+        "Responsive layout"
+      ],
+      "palette": [
+        "#F5F6FA",
+        "#1E293B",
+        "#9CA2AA"
+      ],
+      "screens": [
+        "web/sunbeam-ind/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/sunbeam-ind.jpg",
+      "live": false
+    },
+    {
+      "slug": "medhaam",
+      "name": "Medhaam Preschool & Daycare",
+      "url": "https://www.medhaam.com/",
+      "type": "web",
+      "platform": "Custom Web Platforms",
+      "industry": "Education (Preschool)",
+      "country": "India",
+      "summary": "Award-winning preschool and daycare chain in Gurugram with corporate onsite daycares.",
+      "design_focus": "Warm, playful visuals for parents, with fee and enquiry forms always one tap away.",
+      "ui_highlights": [
+        "PHP site with programme pages",
+        "10+ centre pages",
+        "Sticky 'Get Fee Details' and corporate enquiry lead forms (reCAPTCHA)",
+        "Corporate partner logo carousel",
+        "Parent video testimonials",
+        "Blog and careers"
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#F8B522",
+        "#A3352F",
+        "#D18841",
+        "#DED2B3"
+      ],
+      "screens": [
+        "web/medhaam/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/medhaam.jpg",
+      "live": true
+    },
+    {
+      "slug": "hopeekasha",
+      "name": "Hope Ek A.S.H.A.",
+      "url": "https://hopeekasha.org/",
+      "type": "web",
+      "platform": "Custom Web Platforms",
+      "industry": "NGO / Healthcare",
+      "country": "India",
+      "summary": "Delhi NGO (est. 2001, UN ECOSOC special consultative status) running dementia day-care and residential care.",
+      "design_focus": "Credibility and empathy first, with clear donation and help-line actions.",
+      "ui_highlights": [
+        "PHP site with service carousels",
+        "Awareness/memory-camp pages",
+        "Online donation flow with tax-saving CTA",
+        "Testimonials",
+        "Blog with slug-based detail pages",
+        "Partner logos",
+        "Gallery and WhatsApp/call widgets"
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#453441",
+        "#D7CECF",
+        "#ED2435",
+        "#929096"
+      ],
+      "screens": [
+        "web/hopeekasha/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/hopeekasha.jpg",
+      "live": true
+    },
+    {
+      "slug": "aedium",
+      "name": "Aedium Design",
+      "url": "https://www.aedium.design/",
+      "type": "web",
+      "platform": "Custom Web Platforms",
+      "industry": "Architecture",
+      "country": "India",
+      "summary": "Bengaluru-based integrated architecture, interiors and urban-planning practice (45M+ sq ft, 130+ people, 5 studios).",
+      "design_focus": "Minimal, image-first design that lets the built work and client roster carry credibility.",
+      "ui_highlights": [
+        "Video hero",
+        "Animated stats",
+        "Expertise index",
+        "Leadership section",
+        "70+ client logo wall",
+        "Awards list",
+        "Filterable project portfolio with detail pages",
+        "Blogs",
+        "Careers and newsletter"
+      ],
+      "palette": [
+        "#343A3F",
+        "#606C77",
+        "#0F1113",
+        "#ADB8C1"
+      ],
+      "screens": [
+        "web/aedium/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/aedium.jpg",
+      "live": true
+    },
+    {
+      "slug": "shtc",
+      "name": "SHTC - PoSH Training & Compliance",
+      "url": "https://www.shtc.co.in/",
+      "type": "web",
+      "platform": "Custom Web Platforms",
+      "industry": "HR Compliance / E-learning",
+      "country": "India",
+      "summary": "Subscription-based PoSH (Prevention of Sexual Harassment) training and compliance platform for Indian organisations.",
+      "design_focus": "Trust-led B2B messaging with clear subscription and demo funnels.",
+      "ui_highlights": [
+        "Marketing site linked to an e-learning LMS (company registration, login, certificate lookup)",
+        "Service pages",
+        "Demo-request modal with company-size selector",
+        "Team slider",
+        "Client logo marquee",
+        "Testimonials",
+        "FAQ accordion and blog"
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#916085",
+        "#CDC5C3"
+      ],
+      "screens": [
+        "web/shtc/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/shtc.jpg",
+      "live": true
+    },
+    {
+      "slug": "bajajgroup",
+      "name": "Bajaj Group",
+      "url": "https://www.bajajgroup.org/",
+      "type": "web",
+      "platform": "Custom Web Platforms",
+      "industry": "Corporate Conglomerate",
+      "country": "India",
+      "summary": "Corporate website for the Bajaj Group conglomerate (sugar & ethanol, thermal energy, consumer care, Bajaj Foundation CSR).",
+      "design_focus": "Storytelling hero and business-by-business KPIs for investors and media.",
+      "ui_highlights": [
+        "Animated line-art 'Bajaj Story' hero",
+        "Business cards",
+        "Animated KPI counters per vertical",
+        "Media coverage",
+        "Video library with modal player",
+        "Investors",
+        "Press releases and careers"
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#DEB4BB",
+        "#AB1738",
+        "#C96D82"
+      ],
+      "screens": [
+        "web/bajajgroup/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/bajajgroup.jpg",
+      "live": true
+    },
+    {
+      "slug": "angur",
+      "name": "Angur Pulses",
+      "url": "https://www.angur.com/",
+      "type": "web",
+      "platform": "Custom Web Platforms",
+      "industry": "FMCG / Food",
+      "country": "India",
+      "summary": "D2C e-commerce site for a Gujarat pulses brand (since 1965; toor dal, besan, whole pulses) with a US export arm.",
+      "design_focus": "Illustrated brand storytelling combined with a simple D2C shopping flow.",
+      "ui_highlights": [
+        "Illustrated storytelling scroll sections",
+        "Mega-menu product preview with MRP/sale prices",
+        "Cart drawer",
+        "Wishlist",
+        "Search overlay",
+        "Recipes",
+        "Export network page",
+        "Blog and WhatsApp chat"
+      ],
+      "palette": [
+        "#F0AC1D",
+        "#8BA033",
+        "#D3CF63",
+        "#7B572A",
+        "#F9E5B9"
+      ],
+      "screens": [
+        "web/angur/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/angur.jpg",
+      "live": true
+    },
+    {
+      "slug": "drshilpagupta",
+      "name": "Dr. Shilpa Gupta",
+      "url": "https://drshilpagupta.com/",
+      "type": "web",
+      "platform": "Custom Web Platforms",
+      "industry": "Mental Health / Personal Brand",
+      "country": "India",
+      "summary": "Personal brand site for a trauma-informed therapist, trainer and founder of EmoAid Wellness Centre in Greater Kailash, Delhi.",
+      "design_focus": "Calm, warm palette and gentle copy that make booking a session feel safe.",
+      "ui_highlights": [
+        "Session booking",
+        "Offerings pages (therapy, parenting, certified courses, trainings, workshops)",
+        "Role slider",
+        "Client testimonials carousel",
+        "Podcast",
+        "Gallery",
+        "Blog and Google-rating badge"
+      ],
+      "palette": [
+        "#4B4942",
+        "#2B2A28",
+        "#CFB8A4",
+        "#947C6A",
+        "#E5DDD5"
+      ],
+      "screens": [
+        "web/drshilpagupta/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/drshilpagupta.jpg",
+      "live": true
+    },
+    {
+      "slug": "divyamodi",
+      "name": "Divya Modi",
+      "url": "https://divyamodi.com/",
+      "type": "web",
+      "platform": "Custom Web Platforms",
+      "industry": "Personal Brand / Thought Leadership",
+      "country": "India",
+      "summary": "Personal brand and thought-leadership site for an entrepreneur, mentor and women's-education advocate.",
+      "design_focus": "Tabbed roles, video and writing organised to build authority quickly.",
+      "ui_highlights": [
+        "Hero with photo collage",
+        "Tabbed Mentor/Academic/Changemaker sections",
+        "Video (vlog) carousel with modal player",
+        "Categorised blog",
+        "'Impactful Moments' gallery",
+        "Testimonial tabs",
+        "Press/news page and newsletter signup"
+      ],
+      "palette": [
+        "#F3FDFF",
+        "#28303E",
+        "#A0928E",
+        "#080A0F",
+        "#D9DAD5"
+      ],
+      "screens": [
+        "web/divyamodi/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/divyamodi.jpg",
+      "live": true
+    },
+    {
+      "slug": "ciscientists",
+      "name": "CI Scientists",
+      "url": "https://www.ciscientists.com/",
+      "type": "web",
+      "platform": "Custom Web Platforms",
+      "industry": "Pharma Consulting",
+      "country": "India",
+      "summary": "Boutique pharma/biotech/med-device competitive-intelligence consultancy (India, UAE; US clients).",
+      "design_focus": "Bold video hero and concise sections aimed at senior pharma decision-makers.",
+      "ui_highlights": [
+        "Video hero with rotating headlines",
+        "Off-canvas accordion navigation",
+        "Leadership cards",
+        "Offerings (consulting and products)",
+        "Therapy-area expertise",
+        "Client testimonial slider and careers"
+      ],
+      "palette": [
+        "#A7A49F",
+        "#958575",
+        "#0E100D",
+        "#FFFFFF",
+        "#362F22"
+      ],
+      "screens": [
+        "web/ciscientists/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/ciscientists.jpg",
+      "live": true
+    },
+    {
+      "slug": "acme",
+      "name": "ACME Group",
+      "url": "https://acme.in/",
+      "type": "web",
+      "platform": "Custom Web Platforms",
+      "industry": "Clean Energy Conglomerate",
+      "country": "India",
+      "summary": "Corporate site for a green-energy conglomerate (ACME Solar Holdings, green hydrogen/ammonia, solar module manufacturing, green HBI/DRI steel, ACME Poshan nutrition).",
+      "design_focus": "News-led hero and business cards that explain a multi-vertical group at a glance.",
+      "ui_highlights": [
+        "News-driven hero carousel",
+        "'Power of 5' business cards",
+        "Impact slider",
+        "Founder quote",
+        "Launchpad partnership page",
+        "Media centre with press releases",
+        "Careers and policy pages"
+      ],
+      "palette": [
+        "#EAECF1",
+        "#131E15",
+        "#9A8E7C",
+        "#9BB8B6",
+        "#4A5744"
+      ],
+      "screens": [
+        "web/acme/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/acme.jpg",
+      "live": true
+    },
+    {
+      "slug": "amandashieldsinteriors",
+      "name": "Amanda Shields Interiors",
+      "url": "https://www.amandashieldsinteriors.com/",
+      "type": "web",
+      "platform": "Custom Web Platforms",
+      "industry": "Interior Design",
+      "country": "Canada",
+      "summary": "Portfolio site for a residential interior-design studio in York Region / Toronto, Ontario.",
+      "design_focus": "Generous whitespace and full-bleed photography so the interiors speak for themselves.",
+      "ui_highlights": [
+        "Full-bleed image slider",
+        "Project case-study pages (Millcroft, Woodmount, Kingswood)",
+        "Video project feature",
+        "'As seen on' press logos",
+        "Curated shop picks",
+        "Lead-magnet paint-guide download with email capture",
+        "Blog and inquiry form"
+      ],
+      "palette": [
+        "#DAD9D7",
+        "#FFFFFF",
+        "#1D1918",
+        "#7C7165",
+        "#9D978F"
+      ],
+      "screens": [
+        "web/amandashieldsinteriors/screenshot.jpg"
+      ],
+      "thumbnail": "assets/thumbnails/amandashieldsinteriors.jpg",
+      "live": true
+    }
+  ]
+}
