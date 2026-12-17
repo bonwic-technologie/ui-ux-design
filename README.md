@@ -103,7 +103,6 @@ Shareholder rewards app that unlocks gift cards, cashbacks and discounts from li
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="web/ciscientists/README.md"><img src="assets/thumbnails/ciscientists.jpg" alt="CI Scientists" width="100%"></a><br><b><a href="web/ciscientists/README.md">CI Scientists</a></b><br><sub>Pharma Consulting · India</sub><br><sub><a href="https://www.ciscientists.com/">ciscientists.com</a></sub></td>
-    <td width="33%" valign="top"><a href="web/acme/README.md"><img src="assets/thumbnails/acme.jpg" alt="ACME Group" width="100%"></a><br><b><a href="web/acme/README.md">ACME Group</a></b><br><sub>Clean Energy Conglomerate · India</sub><br><sub><a href="https://acme.in/">acme.in</a></sub></td>
     <td width="33%" valign="top"><a href="web/amandashieldsinteriors/README.md"><img src="assets/thumbnails/amandashieldsinteriors.jpg" alt="Amanda Shields Interiors" width="100%"></a><br><b><a href="web/amandashieldsinteriors/README.md">Amanda Shields Interiors</a></b><br><sub>Interior Design · Canada</sub><br><sub><a href="https://www.amandashieldsinteriors.com/">amandashieldsinteriors.com</a></sub></td>
   </tr>
 </table>
